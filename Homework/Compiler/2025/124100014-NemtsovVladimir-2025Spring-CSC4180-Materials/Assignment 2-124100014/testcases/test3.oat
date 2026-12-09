@@ -1,0 +1,9 @@
+int main() {
+    var condition = true;
+    if (condition) {
+        print_string("Condition is true");
+    } else {
+        print_string("Condition is false");
+    }
+    return 0;
+}

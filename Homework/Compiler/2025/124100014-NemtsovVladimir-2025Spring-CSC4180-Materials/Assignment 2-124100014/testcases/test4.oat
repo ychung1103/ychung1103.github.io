@@ -1,0 +1,9 @@
+int add(int a, int b) {
+    return a + b;
+}
+
+int main() {
+    var result = add(10, 20);
+    print_int(result);
+    return 0;
+}

@@ -1,0 +1,7 @@
+int main() {
+    var x = 42;
+    var y = "Oat Language";
+    print_int(x);
+    print_string(y);
+    return 0;
+}
